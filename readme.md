@@ -3,50 +3,53 @@
 <img src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" width="420" />
 
 <h1>
-  Aman Singh
+  Aman & Niraj
 </h1>
 
 <p>
-  <strong>Full Stack Developer</strong><br/>
-  <em>Building systems • Scaling ideas • Writing clean, disposable code</em>
+  <strong>Full Stack Engineers</strong><br/>
+  <em>Two engineers • One project • Shared ownership</em>
 </p>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/aman-singh21/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:work.singhaman@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/SinghAman21">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-</a>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👋 About This Repository
 
-I’m a **systems-focused full-stack developer** passionate about building reliable backends, clean APIs, and modern web interfaces. I care deeply about **performance**, **maintainability**, and **scalability**, and I enjoy working with codebases that are easy to evolve over time.
+This repository represents a **collaborative project** built and maintained by **two full-stack engineers working as a single team**. We jointly design, build, and maintain the system end-to-end — from backend architecture to frontend experience and infrastructure.
 
-- 🔭 **Currently building:**  
-  **[Watchtower](https://github.com/SinghAman21/watchtower)** — a high-performance uptime monitoring system built with **Go** and **Next.js**
-
-- 🌱 **Currently learning:**  
-  Advanced **Golang concurrency**, **distributed systems**, and **cloud architecture**
-
-- 💬 **Ask me about:**  
-  Go backends, system design, APIs, React, and Next.js
-
-- ⚡ **Fun fact:**  
-  The best code is easy to read, easy to change, and easy to delete
-
+Our focus is on **real-world engineering practices**, clean system design, and building software that can scale while remaining easy to maintain.
 
 ---
 
-## 🧰 Tech Stack
+## 🚀 The Project
+
+- 🔭 **Current Project:**  
+  **[Watchtower](https://github.com/SinghAman21/watchtower)** — a high-performance uptime monitoring system built with **Go** and **Next.js**
+
+- 🎯 **Goal:**  
+  Build a production-ready monitoring platform with strong reliability, observability, and performance guarantees.
+
+- 🤝 **Collaboration Model:**  
+  Shared ownership, code reviews, design discussions, and collective responsibility for quality.
+
+---
+
+## 🧠 What We Care About
+
+- System design and backend reliability  
+- Clean, well-documented APIs  
+- Performance and scalability  
+- Maintainable codebases  
+- Practical cloud and DevOps workflows  
+
+---
+
+## 🧰 Shared Tech Stack
 
 <div align="center">
 
@@ -67,7 +70,7 @@ I’m a **systems-focused full-stack developer** passionate about building relia
 
 ---
 
-## 📈 GitHub Activity
+## 📈 Project Activity
 
 <div align="center">
 
@@ -79,11 +82,11 @@ I’m a **systems-focused full-stack developer** passionate about building relia
 
 ---
 
-## 🧭 Philosophy
+## 🧭 Engineering Principles
 
 <div align="center">
 
-> *"You shall work hard enough to become better than yesterday’s you."*
+> *"Build together. Own the system. Keep it simple enough to change."*
 
 </div>
 
